@@ -1,2 +1,2 @@
 # naturE
-users can download free images from my website 
+users can download free images from the website 
